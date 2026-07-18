@@ -1,0 +1,40 @@
+# Базовая конфигурация ESP-IDF для ESP32-S3-4848S040 (N16R8).
+# Значения выставлены под детектированное железо, не угаданы.
+
+# --- Flash: 16MB QIO ---
+CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y
+CONFIG_ESPTOOLPY_FLASHMODE_QIO=y
+CONFIG_ESPTOOLPY_FLASHFREQ_80M=y
+# Таблица разделов — кастомная (partitions.csv, board_build.partitions), app 4MB
+
+# --- PSRAM: 8MB Octal (OPI), 80 MHz ---
+CONFIG_SPIRAM=y
+CONFIG_SPIRAM_MODE_OCT=y
+CONFIG_SPIRAM_SPEED_80M=y
+CONFIG_SPIRAM_USE_MALLOC=y
+CONFIG_SPIRAM_TRY_ALLOCATE_WIFI_LWIP=y
+
+# --- Шрифты LVGL (под дизайн UI) ---
+CONFIG_LV_FONT_MONTSERRAT_12=y
+CONFIG_LV_FONT_MONTSERRAT_14=y
+CONFIG_LV_FONT_MONTSERRAT_16=y
+CONFIG_LV_FONT_MONTSERRAT_24=y
+CONFIG_LV_FONT_MONTSERRAT_28=y
+CONFIG_LV_FONT_MONTSERRAT_32=y
+CONFIG_LV_FONT_MONTSERRAT_36=y
+CONFIG_LV_FONT_MONTSERRAT_40=y
+
+# --- Часы (SNTP): два сервера (pool.ntp.org + time.windows.com) ---
+CONFIG_LWIP_SNTP_MAX_SERVERS=2
+
+# --- Консоль: только UART0 (мост CH340) ---
+# Вторичная консоль USB Serial/JTAG работает через внутренний USB PHY, а он сидит
+# на GPIO19/20 — они заняты под GT911 SDA и зелёный канал G1. Модуль гасится целиком:
+# загрузчик всё равно включает его сам, поэтому прошивка в download mode работает.
+CONFIG_ESP_CONSOLE_SECONDARY_NONE=y
+CONFIG_USJ_ENABLE_USB_SERIAL_JTAG=n
+
+# --- Прочее ---
+CONFIG_FREERTOS_HZ=1000
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=8192
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_240=y

@@ -1,0 +1,8 @@
+{
+    "port": 9187,
+    "cycleSeconds": 2,
+    "smartctl": "C:\\Program Files\\smartmontools\\bin\\smartctl.exe",
+    "mftDir": "C:\\Program Files\\Mellanox\\WinMFT",
+    "logFile": "C:\\NASMonitor\\nas-monitor.log",
+    "logMaxBytes": 5242880
+}

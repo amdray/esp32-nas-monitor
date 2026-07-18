@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "pollIntervalSeconds": 2,
+  "host": "NAS",
+  "updatedUtc": "2026-07-18T14:11:24Z",
+  "uptimeSeconds": 672676,
+  "cpu": {
+    "model": "Intel(R) Core(TM) i3-4130T CPU @ 2.90GHz",
+    "cores": 2,
+    "threads": 4,
+    "loadPct": 5,
+    "tempC": 36.5
+  },
+  "memory": {
+    "totalBytes": 8460468224,
+    "freeBytes": 6215569408,
+    "usedPct": 26.5
+  },
+  "nics": [
+    {
+      "id": "lan-10g",
+      "isPrimary": true,
+      "name": "LAN-10G",
+      "description": "Mellanox ConnectX-4 Lx Ethernet Adapter",
+      "status": "up",
+      "linkSpeedBitsPerSec": 10000000000,
+      "tempC": 49,
+      "rxBytesPerSec": 2159652,
+      "txBytesPerSec": 13841,
+      "loadPct": 0
+    },
+    {
+      "id": "ethernet-2",
+      "isPrimary": false,
+      "name": "Ethernet 2",
+      "description": "Intel(R) Ethernet Connection (2) I218-V",
+      "status": "down",
+      "linkSpeedBitsPerSec": 0,
+      "tempC": null,
+      "rxBytesPerSec": null,
+      "txBytesPerSec": null,
+      "loadPct": null
+    }
+  ],
+  "pools": [
+    {
+      "name": "MirrorPool10TB",
+      "health": "ok",
+      "driveLetter": "H",
+      "volumeLabel": "Mirror10TB",
+      "sizeBytes": 9998666035200,
+      "freeBytes": 6620342595584,
+      "usedPct": 33.8,
+      "disks": [
+        {
+          "id": "WD-SERIAL-1",
+          "model": "WDC WUS721010ALE6L4",
+          "serial": "WD-SERIAL-1",
+          "mediaType": "hdd",
+          "busType": "sata",
+          "sizeBytes": 10000831348736,
+          "health": "ok",
+          "smartPassed": true,
+          "powerState": "standby",
+          "loadPct": 0,
+          "tempC": 30,
+          "tempReadUtc": "2026-07-18T10:00:43Z",
+          "powerOnHours": 31876
+        },
+        {
+          "id": "WD-SERIAL-2",
+          "model": "WDC WUS721010ALE6L4",
+          "serial": "WD-SERIAL-2",
+          "mediaType": "hdd",
+          "busType": "sata",
+          "sizeBytes": 10000831348736,
+          "health": "ok",
+          "smartPassed": true,
+          "powerState": "standby",
+          "loadPct": 0,
+          "tempC": 31,
+          "tempReadUtc": "2026-07-18T10:00:29Z",
+          "powerOnHours": 32141
+        }
+      ]
+    },
+    {
+      "name": "MirrorPool12TB",
+      "health": "ok",
+      "driveLetter": "G",
+      "volumeLabel": "Mirror12TB",
+      "sizeBytes": 11997973311488,
+      "freeBytes": 1722740322304,
+      "usedPct": 85.6,
+      "disks": [
+        {
+          "id": "HGST-SERIAL-1",
+          "model": "HGST HUH721212ALE604",
+          "serial": "HGST-SERIAL-1",
+          "mediaType": "hdd",
+          "busType": "sata",
+          "sizeBytes": 12000138625024,
+          "health": "ok",
+          "smartPassed": true,
+          "powerState": "active",
+          "loadPct": 1,
+          "tempC": 34,
+          "tempReadUtc": "2026-07-18T14:10:48Z",
+          "powerOnHours": 7363
+        },
+        {
+          "id": "HGST-SERIAL-2",
+          "model": "HGST HUH721212ALE604",
+          "serial": "HGST-SERIAL-2",
+          "mediaType": "hdd",
+          "busType": "sata",
+          "sizeBytes": 12000138625024,
+          "health": "ok",
+          "smartPassed": true,
+          "powerState": "active",
+          "loadPct": 2,
+          "tempC": 33,
+          "tempReadUtc": "2026-07-18T14:11:23Z",
+          "powerOnHours": 7365
+        }
+      ]
+    }
+  ],
+  "otherDisks": [
+    {
+      "id": "SSD-SERIAL-1",
+      "model": "KINGSTON SA400S37240G",
+      "serial": "SSD-SERIAL-1",
+      "mediaType": "ssd",
+      "busType": "sata",
+      "sizeBytes": 240057409536,
+      "health": "ok",
+      "smartPassed": true,
+      "powerState": "active",
+      "loadPct": 0,
+      "tempC": 32,
+      "tempReadUtc": "2026-07-18T14:10:24Z",
+      "powerOnHours": 18429
+    }
+  ]
+}

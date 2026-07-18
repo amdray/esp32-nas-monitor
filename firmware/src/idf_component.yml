@@ -1,0 +1,8 @@
+## Managed-компоненты ESP-IDF (тянутся component-менеджером при сборке)
+dependencies:
+  espressif/esp_lcd_st7701: "*"
+  espressif/esp_lcd_panel_io_additions: "*"
+  espressif/esp_lcd_touch_gt911: "*"
+  espressif/esp_lvgl_port: "^2"
+  lvgl/lvgl: "^9.2"
+  espressif/cjson: "^1.7.19"

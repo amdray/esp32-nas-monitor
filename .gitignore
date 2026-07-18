@@ -1,0 +1,23 @@
+# Секреты: реальный credentials.h не коммитится, шаблон — credentials.h.example
+firmware/src/credentials.h
+
+# Сборка PlatformIO / ESP-IDF
+firmware/.pio/
+firmware/managed_components/
+firmware/build.log
+firmware/upload.log
+# sdkconfig генерируется из sdkconfig.defaults на каждую среду
+firmware/sdkconfig.*
+!firmware/sdkconfig.defaults
+
+# Логи сервера
+server/*.log
+
+# Python
+__pycache__/
+*.pyc
+
+# Windows
+Thumbs.db
+desktop.ini
+.DS_Store
