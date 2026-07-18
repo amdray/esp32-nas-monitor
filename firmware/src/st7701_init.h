@@ -1,5 +1,5 @@
-// АВТОГЕНЕРАЦИЯ из Arduino_GFX st7701_type1_init_operations — не править руками.
-// Источник: Arduino_ST7701_RGBPanel.h (проверенная рабочая init-последовательность панели).
+// Источник: Arduino_GFX, Arduino_ST7701_RGBPanel.h, последовательность
+// st7701_type1_init_operations — проверенная рабочая инициализация панели.
 #pragma once
 #include "esp_lcd_st7701.h"
 
